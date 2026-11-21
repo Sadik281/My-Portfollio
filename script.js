@@ -7,7 +7,6 @@
 document.addEventListener('DOMContentLoaded', () => {
   initFavicon();
   initCanvas();
-  initCursor();
   initNavbar();
   initAvatarSlideshow();
   initTyping();
@@ -150,7 +149,8 @@ function initCanvas() {
   window.addEventListener('resize', resize);
 
   // Particles
-  for (let i = 0; i < 60; i++) {
+  const particleCount = window.matchMedia('(max-width: 900px)').matches ? 24 : 60;
+  for (let i = 0; i < particleCount; i++) {
     particles.push({
       x: Math.random() * 2000,
       y: Math.random() * 1200,
@@ -295,7 +295,8 @@ function initTyping() {
     'Computer Science Student',
     'Web Developer',
     'Future Android Engineer',
-    'Problem Solver'
+    'Problem Solver',
+    'Founder'
   ];
   let ri = 0, ci = 0, deleting = false;
 
