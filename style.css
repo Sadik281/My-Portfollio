@@ -1657,6 +1657,10 @@ span,
   background: linear-gradient(135deg, #2a1a0f, #402010);
 }
 
+.project-img-5 {
+  background: linear-gradient(135deg, #0f3a35, #1b6b57);
+}
+
 .project-img::after {
   content: '';
   position: absolute;
